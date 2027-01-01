@@ -1,3 +1,4 @@
+<img width="2688" height="1512" alt="Gemini_Generated_Image_4927e7cf661323db" src="https://github.com/user-attachments/assets/0d4df9f7-2b75-4cb3-a0f1-87a395d60496" />
 # CNN-Fashion-MNIST
 Architecture Highlights:
 
